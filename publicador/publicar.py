@@ -221,7 +221,7 @@ def main():
         return 1
     except ErroMeta as e:  # token vencido ou inválido: avisa no log sem falhar a cada 10 min (evita e-mail repetido)
         print(f"TOKEN DA META COM PROBLEMA, nada publicado: {e}")
-        return 0
+        return 1 if "--teste" in sys.argv else 0  # teste manual fica vermelho; o cron não manda e-mail repetido
     print(f"Página: {meta.pagina} | Instagram: @{meta.ig_nome or '(não ligado)'}")
     if "--teste" in sys.argv:
         return 0

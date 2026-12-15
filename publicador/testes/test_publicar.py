@@ -55,6 +55,15 @@ class TestPublicador(unittest.TestCase):
             self.assertEqual(publicar.main(), 1)
             pub.assert_not_called()
 
+    def test_token_invalido_falha_so_no_teste_manual(self):
+        erro = publicar.ErroMeta("HTTP 400: Invalid OAuth access token")
+        with mock.patch.object(publicar, "chamar", side_effect=erro), \
+             mock.patch.dict(os.environ, {"META_TOKEN": "t"}):
+            with mock.patch.object(sys, "argv", ["publicar.py", "--teste"]):
+                self.assertEqual(publicar.main(), 1)
+            with mock.patch.object(sys, "argv", ["publicar.py"]):
+                self.assertEqual(publicar.main(), 0)
+
     def test_erro_meta_vira_ErroMeta(self):
         corpo = {"error": {"message": "Session has expired", "code": 190, "error_subcode": 463}}
         with mock.patch("urllib.request.urlopen", falha(400, corpo)):
