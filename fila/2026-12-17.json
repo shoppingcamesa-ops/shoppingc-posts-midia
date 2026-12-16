@@ -13,6 +13,19 @@
   "legenda": ""
  },
  {
+  "id": "2026-12-17T10:00-produto-editorial",
+  "quando": "2026-12-17T10:00:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-17/produto-1000.jpg"
+  ],
+  "legenda": "Travesseiro Ergosoft\n\n50 cm x 70 cm com lombada de 5 cm, 650 g, tecido ultra macio, antiácaro e hipoalergênico (Catálogo Nacional Camesa 2026-2).\n\nInsight para o lojista: venda travesseiro em par e ofereça a fronha junto. Assim o cliente já sai com o conjunto pronto para usar.\n\nPedido mínimo R$ 2.500 no Shopping Camesa.\n\nJá é cliente? O televendas Camesa tem atendimento diferenciado: (11) 2050-0180.\n\n#Camesa #ShoppingCamesa #CamaMesaBanho #Revenda"
+ },
+ {
   "id": "2026-12-17T12:00-carrossel-editorial",
   "quando": "2026-12-17T12:00:00-03:00",
   "tipo": "carrossel",
