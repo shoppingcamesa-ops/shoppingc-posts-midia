@@ -1,0 +1,129 @@
+[
+ {
+  "id": "2026-12-23T07:30-story-editorial",
+  "quando": "2026-12-23T07:30:00-03:00",
+  "tipo": "story",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/story-0730.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "2026-12-23T08:00-carrossel-editorial",
+  "quando": "2026-12-23T08:00:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/01.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/02.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/03.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/04.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/05.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/06.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/07.jpg"
+  ],
+  "legenda": "Editorial do dia | 23/12\n\nAs notícias para quem revende cama, mesa e banho:\n\n1. 48% vão celebrar o Natal na própria casa; o gasto médio com a ceia deve ser de R$ 351, ante R$ 338 em 2025 (CNDL e SPC Brasil).\n2. Negativados chegam a 84,6 milhões, recorde em outubro, mas o ritmo de alta vem diminuindo (Serasa).\n3. Comércio abriu 12.595 vagas em outubro; o saldo total foi de 3.271 (MTE, Novo Caged).\n4. Confiança do consumidor caiu para 83,5 pontos em novembro, menor nível desde agosto de 2022 (FGV Ibre).\n5. Troca sem defeito não é obrigatória na loja física, a não ser que a loja prometa (Código de Defesa do Consumidor).\n\nInsight para o lojista: a ceia vai ser em casa. Hoje é o dia de deixar toalha de mesa e guardanapos na frente da loja. Se você troca presente, escreva a regra na etiqueta ou na nota.\n\nFontes: CNDL e SPC Brasil (pesquisa de Natal 2026); Serasa, Mapa da Inadimplência (out/2026); MTE, Novo Caged (30/11/2026); FGV Ibre, ICC (24/11/2026); Lei 8.078/1990 (CDC).\n\nJá é cliente? O televendas Camesa tem atendimento diferenciado: (11) 2050-0180.\n\n#Camesa #ShoppingCamesa #CamaMesaBanho #Notícias #Varejo"
+ },
+ {
+  "id": "2026-12-23T10:00-curiosidade-editorial",
+  "quando": "2026-12-23T10:00:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/post-1000.jpg"
+  ],
+  "legenda": "Você sabia? \"Lençol\" quer dizer \"paninho de linho\" em latim.\n\nA palavra vem do latim \"linteolum\", diminutivo de \"linteum\", que era o pano de linho. A raiz é \"linum\", o linho, uma das fibras mais antigas usadas para fazer tecido.\n\nNa sua loja: hoje a maioria dos lençóis é de algodão ou de mistura de fibras. Conte ao cliente qual é a fibra e o que ela muda no toque e na lavagem.\n\nFonte: Dicionário latino Lewis & Short, verbete \"linteolum\"; Wiktionary, verbete \"lençol\".\n\nJá é cliente? O televendas Camesa tem atendimento diferenciado: (11) 2050-0180.\n\n#Camesa #ShoppingCamesa #CamaMesaBanho #VocêSabia"
+ },
+ {
+  "id": "2026-12-23T12:00-reforma-editorial",
+  "quando": "2026-12-23T12:00:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/post-1200-capa.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/post-1200.jpg"
+  ],
+  "legenda": "Reforma tributária: vende para empresa? Ela vai olhar o crédito da sua nota.\n\nA partir de 2027, quem compra de uma empresa do Simples Nacional que recolhe a CBS e o IBS dentro do DAS só aproveita como crédito o valor desses tributos pago no DAS. Se a empresa do Simples recolher CBS e IBS fora do DAS, o crédito do comprador é o valor destacado na nota. Para o consumidor final, nada muda nesse ponto.\n\nInsight para o lojista: se você vende para pousadas, hotéis, salões ou outras empresas, liste esses clientes e peça ao contador para calcular quanto crédito sua nota gera. Assim você responde com segurança quando o cliente perguntar.\n\nFonte: LC 214/2025 e LC 123/2006; Contábeis, \"Crédito IBS e CBS no Simples: cliente comparará fornecedores\" (2026). Confirme com seu contador.\n\nJá é cliente? O televendas Camesa tem atendimento diferenciado: (11) 2050-0180.\n\n#Camesa #ShoppingCamesa #CamaMesaBanho #ReformaTributária #SimplesNacional"
+ },
+ {
+  "id": "2026-12-23T14:00-vendas-editorial",
+  "quando": "2026-12-23T14:00:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/post-1400-capa.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/post-1400.jpg"
+  ],
+  "legenda": "Vendas e marketing: véspera do Natal, toalha de mesa na porta.\n\nPela pesquisa da CNDL e do SPC Brasil, 48% dos consumidores vão celebrar o Natal na própria casa. Quem recebe a família quer a mesa bonita e decide a compra na última hora.\n\nInsight para o lojista: deixe toalhas de mesa e guardanapos na entrada da loja. Pergunte quantos lugares tem a mesa e se ela é redonda ou retangular antes de mostrar a peça: acerta o tamanho e evita troca.\n\nFonte: CNDL e SPC Brasil, pesquisa de Natal 2026.\n\nPedido mínimo R$ 2.500 no Shopping Camesa.\n\nJá é cliente? O televendas Camesa tem atendimento diferenciado: (11) 2050-0180.\n\n#Camesa #ShoppingCamesa #CamaMesaBanho #Vendas #Natal"
+ },
+ {
+  "id": "2026-12-23T15:00-story-editorial",
+  "quando": "2026-12-23T15:00:00-03:00",
+  "tipo": "story",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/story-1500.jpg"
+  ],
+  "legenda": ""
+ },
+ {
+  "id": "2026-12-23T17:00-renda-editorial",
+  "quando": "2026-12-23T17:00:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/post-1700-capa.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/post-1700.jpg"
+  ],
+  "legenda": "Renda extra: kit anfitrião, o presente para quem recebe a ceia.\n\nPela pesquisa da CNDL e do SPC Brasil, 18% vão celebrar o Natal na casa de parentes e 12% na casa dos pais. Quem vai a uma ceia costuma levar um mimo para quem recebe.\n\nComo fazer: monte um kit com pano de prato e toalha de lavabo, amarrado com laço. Ofereça a clientes e grupos e entregue até a manhã do dia 24. Conta ilustrativa: 12 kits com R$ 15 de margem cada somam R$ 180. O resultado depende de quanto e por quanto você vende.\n\nFonte: CNDL e SPC Brasil, pesquisa de Natal 2026.\n\nPedido mínimo R$ 2.500 no Shopping Camesa.\n\nJá é cliente? O televendas Camesa tem atendimento diferenciado: (11) 2050-0180.\n\n#Camesa #ShoppingCamesa #CamaMesaBanho #RendaExtra #Natal"
+ },
+ {
+  "id": "2026-12-23T18:00-estrategia-editorial",
+  "quando": "2026-12-23T18:00:00-03:00",
+  "tipo": "carrossel",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/post-1800-capa.jpg",
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/post-1800.jpg"
+  ],
+  "legenda": "Estratégia do dia: use o recesso de fim de ano para contar o estoque.\n\nDepois do Natal, a loja fica mais calma. É a hora de saber o que sobrou, o que parou e o que acabou.\n\nInsight para o lojista: conte peça por peça, por modelo e cor; separe o que não vendeu nos últimos 90 dias; e liste o que repor no primeiro pedido de janeiro. Assim você não compra repetido e o dinheiro vai para o que gira.\n\nFonte: Sebrae, conteúdos sobre controle e inventário de estoque.\n\nPedido mínimo R$ 2.500 no Shopping Camesa.\n\nJá é cliente? O televendas Camesa tem atendimento diferenciado: (11) 2050-0180.\n\n#Camesa #ShoppingCamesa #CamaMesaBanho #Estoque #GestãoDeLoja"
+ },
+ {
+  "id": "2026-12-23T21:00-story-editorial",
+  "quando": "2026-12-23T21:00:00-03:00",
+  "tipo": "story",
+  "redes": [
+   "instagram",
+   "facebook"
+  ],
+  "midia": [
+   "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2026-12-23/story-2100.jpg"
+  ],
+  "legenda": ""
+ }
+]
