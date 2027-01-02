@@ -113,7 +113,13 @@
   "midia": [
    "https://raw.githubusercontent.com/shoppingcamesa-ops/shoppingc-posts-midia/main/midia/2027-01-02/story-1500.jpg"
   ],
-  "legenda": ""
+  "legenda": "",
+  "feito": {
+   "instagram": "18119155369891717",
+   "facebook": "2212157459509226"
+  },
+  "tentativas": 1,
+  "publicado_em": "2027-01-02T18:00:44+00:00"
  },
  {
   "id": "2027-01-02T17:00-renda-editorial",
